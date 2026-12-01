@@ -2,7 +2,7 @@
 # 接続情報は .env から読む（.env.example を参照）。ポートは 5432 で固定。
 services:
   db:
-    image: postgres:18
+    image: postgres:19
     container_name: room-booking-db
     environment:
       POSTGRES_DB: ${DB_NAME}
